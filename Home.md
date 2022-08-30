@@ -5,3 +5,6 @@
 
 ### Información acerca de los precios de exaroton
 ¿Quieres más información acerca de los precios de exaroton? lee más información aquí: [Precios](https://github.com/Alex22sv/exarotonUnofficialEsWiki/wiki/Precios)
+
+### Información acerca de cómo mover un servidor de Aternos a exaroton
+¿Quieres mover tu servidor de Aternos a exaroton? lee más información aquí: [Mover servidor de Aternos a exaroton](https://github.com/Alex22sv/exarotonUnofficialEsWiki/wiki/Mover-servidor-de-Aternos-a-exaroton)
