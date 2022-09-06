@@ -8,3 +8,6 @@
 
 ### Información acerca de cómo mover un servidor de Aternos a exaroton
 ¿Quieres mover tu servidor de Aternos a exaroton? lee más información aquí: [Mover servidor de Aternos a exaroton](https://github.com/Alex22sv/exarotonUnofficialEsWiki/wiki/Mover-servidor-de-Aternos-a-exaroton)
+
+### Información acerca de cómo utilizar el bot de Discord de exaroton
+¿Quieres realizar ciertas funciones en tu servidor de exaroton desde Discord? lee más información aquí: [Bot de Discord de exaroton](https://github.com/Alex22sv/exarotonUnofficialEsWiki/wiki/Bot-de-Discord-de-exaroton) 
